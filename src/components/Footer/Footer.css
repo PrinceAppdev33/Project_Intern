@@ -1,0 +1,141 @@
+.footer {
+  background-color: var(--color-mint);
+  position: relative;
+  overflow: hidden;
+  padding-top: 100px;
+  font-family: var(--font-body);
+}
+
+.newsletter-section {
+  text-align: center;
+  position: relative;
+  margin-bottom: 80px;
+  z-index: 2;
+}
+
+.newsletter-title {
+  font-size: 3.5rem;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+.squiggle-top {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 40px;
+}
+
+.newsletter-desc {
+  color: var(--color-text-light);
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+.subscribe-btn {
+  background-color: #1a1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 30px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.subscribe-btn:hover {
+  transform: translateY(-2px);
+  background-color: #333;
+}
+
+.shape-purple-half-circle {
+  position: absolute;
+  right: -50px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100px;
+  height: 200px;
+  background-color: var(--color-purple);
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  z-index: -1;
+}
+
+.footer-links-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 50px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-col-title {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.highlight-mint-bg {
+  background-color: #4CAF50; /* Adjust to match the image precisely if needed, looks green */
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 12px;
+}
+
+.footer-column a, .footer-column .contact-info li {
+  color: var(--color-text-light);
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  color: var(--color-text);
+}
+
+.contact-info li {
+  line-height: 1.6;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 20px 0 40px;
+  color: var(--color-text-light);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .newsletter-title {
+    font-size: 2.5rem;
+  }
+  
+  .footer-links-container {
+    flex-direction: column;
+  }
+}
